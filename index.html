@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Password Validator</title>
+    <link rel="stylesheet" href="index.css" />
+  </head>
+  <body>
+    <main class="validator">
+      <header class="validator-header">
+        <div class="header-icon">🔒</div>
+        <h1>Password Validator</h1>
+        <p>Check your password requirements</p>
+      </header>
+
+      <!-- Password input -->
+
+      <div class="input-group">
+        <label for="password-input">Password</label>
+
+        <div class="password-field">
+          <input
+            type="password"
+            id="password-input"
+            placeholder="Enter your password"
+            autocomplete="off"
+          />
+
+          <button id="toggle-password" type="button">Show</button>
+        </div>
+      </div>
+
+      <!-- Progress -->
+
+      <div class="progress-section">
+        <div class="progress-header">
+          <h2>Password requirements</h2>
+
+          <span id="requirements-count">0/6</span>
+        </div>
+
+        <div class="progress-track">
+          <div id="progress-bar"></div>
+        </div>
+      </div>
+
+      <!-- Password requirements -->
+
+      <ul class="requirements">
+        <li id="length-rule" class="requirement">
+          <span class="rule-icon"></span>
+          At least 8 characters
+        </li>
+
+        <li id="uppercase-rule" class="requirement">
+          <span class="rule-icon"></span>
+          One uppercase letter (A–Z)
+        </li>
+
+        <li id="lowercase-rule" class="requirement">
+          <span class="rule-icon"></span>
+          One lowercase letter (a–z)
+        </li>
+
+        <li id="number-rule" class="requirement">
+          <span class="rule-icon"></span>
+          One number (0–9)
+        </li>
+
+        <li id="symbol-rule" class="requirement">
+          <span class="rule-icon"></span>
+          One special character
+        </li>
+
+        <li id="space-rule" class="requirement">
+          <span class="rule-icon"></span>
+          No spaces
+        </li>
+      </ul>
+
+      <!-- Validation status -->
+
+      <div id="password-status" class="password-status">
+        Enter a password to begin
+      </div>
+
+      <!-- Reset button -->
+
+      <button id="reset-btn" class="reset-btn">↺ Reset password</button>
+    </main>
+    <script src="index.js"></script>
+  </body>
+</html>
