@@ -77,4 +77,8 @@ This application is an educational project that checks predefined password requi
 
 Developed as part of my JavaScript learning journey.
 
+## Live Demo
+
+https://aledjan1.github.io/Password-Rules/
+
 **Week 4 — Day 25 | JavaScript Fundamentals**
